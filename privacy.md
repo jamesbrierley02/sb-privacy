@@ -1,6 +1,6 @@
 # SB & Sons – Privacy Policy
 
-**Effective date:** 18 November 2026
+**Effective date:** 27 November 2026
 
 This policy explains how SB & Sons Transport Services Limited ("we", "us") uses personal data in the SB & Sons iOS app. The app is a private business tool for arranging and carrying out deliveries for our customers and partner depots. It is not available to the public.
 
@@ -19,6 +19,7 @@ Our admin staff, our drivers, and staff at our customers' depots. Accounts are c
 - **Delivery records:** time slot (First Drop, 9am–12pm, 12–5pm), status updates, assigned driver, and delivery history.
 - **Proof-of-delivery photos:** photos a driver takes or chooses using the phone's camera or photo library when completing a delivery. The app only accesses the camera/photos when you choose to add a photo.
 - **Location:** the app does **not** collect or track your device's location. Map routes are worked out from the depot and delivery addresses, not from the driver's phone.
+- **Crash and performance reports:** if the app or website has a problem, we send a technical report (device type, app version and what went wrong, plus an account reference number, but not your name or email) to our error-monitoring provider, Sentry, so we can find and fix bugs.
 
 ## Route and postcode lookups
 To show the road route, miles and drive time, depot and delivery postcodes or map coordinates are sent to:
@@ -36,6 +37,7 @@ Only postcodes/coordinates are sent – no names or phone numbers.
 
 ## Who we share it with
 - **Supabase** – hosts our database, sign-in and file storage in its London (UK) region.
+- **Sentry** – our error-monitoring provider; we send crash and performance reports as described above.
 - **Route and postcode services** listed above (including Google Maps for mileage), for postcode/coordinate lookups only.
 - **Our customers’ depots** – the depot that booked a delivery can see its status and proof of delivery.
 - Authorities or advisers where the law requires it.
