@@ -24,7 +24,7 @@ Our admin staff, our drivers, and staff at our customers' depots. Accounts are c
 ## Route and postcode lookups
 To show the road route, miles and drive time, depot and delivery postcodes or map coordinates are sent to:
 - **postcodes.io** – to convert postcodes into map coordinates;
-- **Google Maps (Routes API)** – to calculate the **shortest of Google's suggested driving routes** for mileage and pricing (not a straight-line estimate);
+- **Google Maps (Routes API)** – to calculate the **fastest driving route in live traffic** for mileage and pricing (not a straight-line estimate);
 - **OpenRouteService** (openrouteservice by HeiGIT) and, if needed, **OSRM** (project-osrm.org) – used if Google Maps is unavailable, and to draw the route line on the map (the map itself is not a Google map).
 Map data © OpenStreetMap contributors. © openrouteservice by HeiGIT | Data from OpenStreetMap. Distance: Google Maps, where that figure is used.
 Only postcodes/coordinates are sent – no names or phone numbers.
